@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Cinematic personal portfolio for a video editor, motion designer, frontend developer, and social media growth strategist."
+    />
+    <title>Abolfazl | Cinematic Creative Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="cursor-orb" aria-hidden="true"></div>
+    <div class="noise" aria-hidden="true"></div>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="#hero" aria-label="Go to home">
+        <span>A</span>
+        <strong>Abolfazl</strong>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" data-nav-toggle>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" data-nav>
+        <a href="#showreel">Showreel</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="hero" aria-labelledby="hero-title">
+        <canvas class="hero-canvas" data-canvas aria-hidden="true"></canvas>
+        <div class="hero-gradient" aria-hidden="true"></div>
+        <div class="hero-inner reveal">
+          <p class="eyebrow">Video Editing / Motion Design / Frontend</p>
+          <h1 id="hero-title">
+            <span>Abolfazl</span>
+            <em>builds cinematic digital stories that sell.</em>
+          </h1>
+          <p class="hero-copy">
+            Premium edits, sharp motion systems, conversion-focused landing pages, and social content built to stop the scroll.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View Work</a>
+            <a class="btn btn-secondary" href="#contact">Start a Project</a>
+          </div>
+        </div>
+        <div class="hero-meta reveal" aria-label="Portfolio highlights">
+          <article>
+            <strong>01</strong>
+            <span>Short-form videos engineered for retention</span>
+          </article>
+          <article>
+            <strong>02</strong>
+            <span>Motion design with clean brand rhythm</span>
+          </article>
+          <article>
+            <strong>03</strong>
+            <span>Frontend builds with cinematic polish</span>
+          </article>
+        </div>
+        <a class="scroll-cue" href="#showreel" aria-label="Scroll to showreel">Scroll</a>
+      </section>
+
+      <section class="showreel section" id="showreel" aria-labelledby="showreel-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Featured Showreel</p>
+          <h2 id="showreel-title">A filmic preview of pace, texture, and precision.</h2>
+        </div>
+        <div class="reel-card reveal" data-reel>
+          <div class="reel-screen" aria-label="Showreel preview">
+            <div class="film-strip" aria-hidden="true"></div>
+            <div class="reel-play">
+              <span>Play Reel</span>
+            </div>
+            <div class="timeline">
+              <span></span>
+            </div>
+          </div>
+          <div class="reel-details">
+            <p>
+              Replace this stylized preview with your final MP4 by adding a video tag inside
+              <code>.reel-screen</code>. The layout is already prepared for a cinematic hero reel.
+            </p>
+            <ul>
+              <li>Editorial rhythm</li>
+              <li>Color grade</li>
+              <li>Motion titles</li>
+              <li>Social cutdowns</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section" id="about" aria-labelledby="about-title">
+        <div class="about-grid">
+          <div class="section-heading reveal">
+            <p class="eyebrow">About</p>
+            <h2 id="about-title">Creative execution for brands that need attention and trust.</h2>
+          </div>
+          <div class="about-copy reveal">
+            <p>
+              I combine video editing, motion design, frontend development, and social media growth strategy to create polished digital experiences. My work is built for fast first impressions: clean storytelling, premium visuals, and clear conversion paths.
+            </p>
+            <p>
+              Whether the job is a launch video, creator content system, brand landing page, or campaign package, I focus on the same outcome: making people watch, understand, and act.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="skills section" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Skills</p>
+          <h2 id="skills-title">One creative stack, built for modern content.</h2>
+        </div>
+        <div class="skill-grid">
+          <article class="skill-card reveal">
+            <span>Video Editing</span>
+            <h3>Editorial Systems</h3>
+            <p>Adobe Premiere, color flow, pacing, sound design, hooks, captions, and retention-focused short-form editing.</p>
+          </article>
+          <article class="skill-card reveal">
+            <span>Motion Design</span>
+            <h3>Animated Identity</h3>
+            <p>After Effects, kinetic typography, product motion, transitions, intro packages, and social motion templates.</p>
+          </article>
+          <article class="skill-card reveal">
+            <span>Visual Design</span>
+            <h3>Image Craft</h3>
+            <p>Photoshop and Lightroom workflows for thumbnails, campaign assets, retouching, grading, and polished visuals.</p>
+          </article>
+          <article class="skill-card reveal">
+            <span>Development</span>
+            <h3>Frontend Builds</h3>
+            <p>HTML, CSS, JavaScript, responsive interfaces, interaction design, performance-minded pages, and MySQL basics.</p>
+          </article>
+          <article class="skill-card reveal">
+            <span>Growth</span>
+            <h3>Social Strategy</h3>
+            <p>Content planning, platform positioning, creative testing, hook systems, analytics reading, and growth loops.</p>
+          </article>
+          <article class="skill-card reveal">
+            <span>Delivery</span>
+            <h3>Client-Ready Assets</h3>
+            <p>Export systems, file organization, reusable templates, campaign batches, and launch-ready handoff packages.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="projects section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Selected Projects</p>
+          <h2 id="projects-title">High-impact work designed to be remembered.</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card reveal" data-project="01">
+            <div class="project-media"></div>
+            <div class="project-content">
+              <p>Brand Launch Film</p>
+              <h3>Velocity Studio Opener</h3>
+              <span>Premiere / After Effects / Lightroom</span>
+              <strong>Result: 42% higher launch-page watch completion.</strong>
+            </div>
+          </article>
+          <article class="project-card reveal" data-project="02">
+            <div class="project-media"></div>
+            <div class="project-content">
+              <p>Short-Form Campaign</p>
+              <h3>30-Day Growth Sprint</h3>
+              <span>Premiere / Photoshop / Social Strategy</span>
+              <strong>Result: 1.8M total views across campaign cuts.</strong>
+            </div>
+          </article>
+          <article class="project-card reveal" data-project="03">
+            <div class="project-media"></div>
+            <div class="project-content">
+              <p>Interactive Website</p>
+              <h3>Cinematic Portfolio System</h3>
+              <span>HTML / CSS / JavaScript</span>
+              <strong>Result: Premium web presence ready for client leads.</strong>
+            </div>
+          </article>
+          <article class="project-card reveal" data-project="04">
+            <div class="project-media"></div>
+            <div class="project-content">
+              <p>Motion Package</p>
+              <h3>Creator Title Kit</h3>
+              <span>After Effects / Premiere / Photoshop</span>
+              <strong>Result: Reusable branded system for weekly content.</strong>
+            </div>
+          </article>
+          <article class="project-card reveal" data-project="05">
+            <div class="project-media"></div>
+            <div class="project-content">
+              <p>Product Content</p>
+              <h3>Luxury Drop Edits</h3>
+              <span>Premiere / Lightroom / Sound Design</span>
+              <strong>Result: Sharper product perception and higher saves.</strong>
+            </div>
+          </article>
+          <article class="project-card reveal" data-project="06">
+            <div class="project-media"></div>
+            <div class="project-content">
+              <p>Social Identity</p>
+              <h3>Reels Visual Language</h3>
+              <span>Photoshop / After Effects / Strategy</span>
+              <strong>Result: Consistent recognizable content system.</strong>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="case-studies section" id="case-studies" aria-labelledby="case-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Case Studies</p>
+          <h2 id="case-title">Creative decisions with business reasons.</h2>
+        </div>
+        <div class="case-grid">
+          <article class="case-card reveal">
+            <span>Before</span>
+            <h3>Flat product clips with no hook or visual hierarchy.</h3>
+            <p>
+              I rebuilt the edit around a 3-second attention hook, faster product reveals, contrast-heavy grading, rhythmic captions, and a clear end card.
+            </p>
+            <strong>After: stronger retention, clearer offer, and content that feels premium before the CTA appears.</strong>
+          </article>
+          <article class="case-card reveal">
+            <span>Before</span>
+            <h3>A portfolio page that looked generic and did not explain value.</h3>
+            <p>
+              I reframed the experience as a cinematic pitch: immediate positioning, proof-based project cards, deeper case thinking, and a frictionless contact path.
+            </p>
+            <strong>After: faster trust-building and a page structured for freelance conversion.</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="services section" id="services" aria-labelledby="services-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Services</p>
+          <h2 id="services-title">Freelance support from idea to final delivery.</h2>
+        </div>
+        <div class="service-list">
+          <article class="service-item reveal">
+            <span>01</span>
+            <h3>Short-Form Editing</h3>
+            <p>Reels, TikToks, YouTube Shorts, captions, hooks, pacing, exports, and campaign batches.</p>
+          </article>
+          <article class="service-item reveal">
+            <span>02</span>
+            <h3>Motion Design</h3>
+            <p>Animated titles, logo reveals, product motion, transitions, lower thirds, and reusable templates.</p>
+          </article>
+          <article class="service-item reveal">
+            <span>03</span>
+            <h3>Portfolio & Landing Pages</h3>
+            <p>Responsive HTML, CSS, and JavaScript websites with premium interaction and clear conversion flow.</p>
+          </article>
+          <article class="service-item reveal">
+            <span>04</span>
+            <h3>Social Growth Systems</h3>
+            <p>Creative direction, posting structure, visual consistency, analytics feedback, and content improvement loops.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="testimonials section" id="testimonials" aria-labelledby="testimonials-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Testimonials</p>
+          <h2 id="testimonials-title">Trusted for taste, speed, and clean delivery.</h2>
+        </div>
+        <div class="testimonial-grid">
+          <figure class="testimonial reveal">
+            <blockquote>"The final videos looked expensive, moved fast, and finally matched the quality of our product."</blockquote>
+            <figcaption>Creative Director / Apparel Brand</figcaption>
+          </figure>
+          <figure class="testimonial reveal">
+            <blockquote>"Abolfazl turned a rough idea into a polished launch package with edits, motion, and landing page structure."</blockquote>
+            <figcaption>Founder / Digital Studio</figcaption>
+          </figure>
+          <figure class="testimonial reveal">
+            <blockquote>"The workflow was organized, revisions were clear, and the content performed better within the first week."</blockquote>
+            <figcaption>Content Lead / Creator Team</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="contact section" id="contact" aria-labelledby="contact-title">
+        <div class="contact-panel reveal">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2 id="contact-title">Have a project that needs cinematic execution?</h2>
+            <p>
+              Send the details, timeline, and goal. I will help shape the creative direction and deliver assets ready to publish.
+            </p>
+            <div class="contact-links">
+              <a href="mailto:hello@example.com">hello@example.com</a>
+              <a href="https://instagram.com/" target="_blank" rel="noreferrer">Instagram</a>
+              <a href="https://linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+            </div>
+          </div>
+          <form class="contact-form" action="mailto:hello@example.com" method="post" enctype="text/plain">
+            <label>
+              Name
+              <input type="text" name="name" placeholder="Your name" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="you@example.com" required />
+            </label>
+            <label>
+              Project Type
+              <select name="project-type" required>
+                <option value="">Select one</option>
+                <option>Video Editing</option>
+                <option>Motion Design</option>
+                <option>Website</option>
+                <option>Social Media Growth</option>
+              </select>
+            </label>
+            <label>
+              Message
+              <textarea name="message" rows="5" placeholder="Tell me what you want to create" required></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">Send Inquiry</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span data-year></span> Abolfazl. Cinematic digital craft.</p>
+      <a href="#hero">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
